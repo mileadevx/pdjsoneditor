@@ -54,7 +54,7 @@
 		"tailwindcss": "^4.1.11",
 		"tw-animate-css": "^1.3.6",
 		"typescript": "^5.0.0",
-		"vite": "^7.0.4"
+		"vite": "^7.3.8"
 	},
 	"dependencies": {
 		"@codemirror/lang-json": "^6.0.2",
